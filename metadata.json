@@ -1,0 +1,6 @@
+{
+  "name": "Sky Arena Lab",
+  "description": "Offline Summoners War PvP team builder and speed-tune optimizer with no sign-in required.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
